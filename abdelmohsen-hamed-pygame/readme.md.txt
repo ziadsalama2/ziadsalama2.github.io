@@ -64,6 +64,6 @@ pip install pygame
 
 ## Author
 
-Created by: **Tony Gaid**
+Created by: **Abdelmohsen Hamed**
 
 School Project – Catch the Star Game
