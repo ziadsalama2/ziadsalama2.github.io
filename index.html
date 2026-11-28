@@ -150,6 +150,76 @@
     </div>
 </section>
 
+						
+<!-- Ball Pen Project Details -->
+<section id="ballpen-details" class="wrapper alt style2">
+    <div class="inner">
+
+        <h2 class="major">How My Production Line Works</h2>
+
+        <p>
+            This project simulates the manufacturing of ballpoint pens
+            using Python. The production line is divided into several
+            stations, from component manufacturing to final shipping.
+        </p>
+
+        <h3>1. Component Manufacturing</h3>
+        <p>
+            Four components are produced: the barrel, tip,
+            ink cartridge, and cap. Each component has its own
+            manufacturing station.
+        </p>
+
+        <h3>2. Quality Control</h3>
+        <p>
+            Components are inspected before assembly. Defective
+            components are rejected, while accepted components
+            are stored in bins for the next stage.
+        </p>
+
+        <h3>3. Assembly and Packaging</h3>
+        <p>
+            The accepted components are assembled into complete pens.
+            Each pen passes through a final quality inspection.
+            Accepted pens are packaged and counted as shipped.
+        </p>
+
+        <h3>4. HMI Control System</h3>
+        <p>
+            I developed a graphical Human-Machine Interface using
+            Python and Tkinter. It includes Start and Stop controls,
+            production counters, rejection information, and
+            an animated view of the manufacturing stations.
+        </p>
+
+        <h3>5. Temperature Monitoring</h3>
+        <p>
+            The simulation includes a PID-controlled ink heater
+            with a temperature setpoint of 65 degrees Celsius.
+            Temperature measurements are sent to InfluxDB
+            and displayed in Grafana. A low-temperature fault
+            can stop production.
+        </p>
+
+        <h3>6. Technologies Used</h3>
+        <ul>
+            <li>Python - Manufacturing simulation</li>
+            <li>Tkinter - HMI control panel</li>
+            <li>InfluxDB - Production data storage</li>
+            <li>Grafana - Temperature monitoring dashboard</li>
+            <li>Git and GitHub - Version control</li>
+        </ul>
+
+        <h3>Production Line Animation</h3>
+        <img src="images/ballpen_production_line.gif"
+             alt="Animated ball pen manufacturing process"
+             style="width:100%; max-width:750px;
+                    height:auto; border-radius:8px;" />
+
+    </div>
+</section>
+
+
 
 						<!-- Project Details -->
 							<section id="three" class="wrapper spotlight style3">
